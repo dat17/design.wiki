@@ -4,7 +4,7 @@ https://qiita.com/thorikawa/items/03b65b75fa9461b53efd
 
 - Asset StoreからTextMesh Proを検索してインポート
 - [フォントな](http://www.fontna.com/)などからフォントを選んでダウンロード
-  - 日本語対応で、ttfのもの
+  - 日本語対応で、ttfかotfのもの
   - 公開するときはライセンスを確認すること
   - itouhiroはてなブログ. http://itouhiro.hatenablog.com/entry/20130602/font など
 - 使いたいフォントのttfファイルを、UnityのProjectフォルダーにドラッグ＆ドロップ
